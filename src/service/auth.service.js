@@ -4,7 +4,7 @@ export async function loginService(req) {
     password: req.password,
   };
   try {
-    const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/auths/login`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_AUTH_BASE_URL}/auths/login`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
